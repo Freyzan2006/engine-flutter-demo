@@ -1,0 +1,16 @@
+{
+  "name": "engine-flutter-demo",
+  "module": "index.ts",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pino": "^10.3.1",
+    "playwright": "^1.61.0"
+  }
+}
